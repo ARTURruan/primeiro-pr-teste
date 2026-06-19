@@ -1,6 +1,6 @@
 # Primeiro PR Teste
 
-Esse repositório foi criado para pratica de pull requests no GitHub.
+Esse repositório foi criado para prática de pull requests no GitHub.
 
 ## Sobre
 
